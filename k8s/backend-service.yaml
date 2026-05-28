@@ -3,7 +3,7 @@ kind: Service
 
 metadata:
   name: backend-service
-
+  namespace: default
 spec:
   selector:
     app: backend
