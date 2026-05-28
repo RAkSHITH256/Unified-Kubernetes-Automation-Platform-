@@ -58,6 +58,3 @@ This project will gradually evolve into a production-grade cloud-native platform
 
 🚧 Currently under active development.
 
-## Author
-
-Rakshith C
