@@ -3,7 +3,7 @@ kind: Deployment
 
 metadata:
   name: backend
-  namespace: default
+  namespace: noteops
 
 spec:
   replicas: 1
@@ -24,3 +24,11 @@ spec:
 
           ports:
             - containerPort: 5000
+
+          securityContext:
+            runAsNonRoot: true
+            allowPrivilegeEscalation: false
+
+            capabilities:
+              drop:
+                - ALL

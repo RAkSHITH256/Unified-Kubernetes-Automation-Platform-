@@ -3,7 +3,7 @@ kind: Deployment
 
 metadata:
   name: frontend
-  namespace: default
+  namespace: noteops
 spec:
   replicas: 1
 

@@ -3,7 +3,7 @@ kind: Service
 
 metadata:
   name: backend-service
-  namespace: default
+  namespace: noteops
 spec:
   selector:
     app: backend

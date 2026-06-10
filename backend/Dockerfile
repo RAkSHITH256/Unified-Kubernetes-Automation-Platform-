@@ -1,15 +1,19 @@
-FROM node:20
+FROM node:20-alpine
 
 WORKDIR /app
 
 COPY package*.json ./
 
-RUN npm install
+RUN npm ci --omit=dev
 
-COPY . .
+COPY prisma ./prisma
 
 RUN npx prisma generate
 
+COPY src ./src
+
 EXPOSE 5000
+
+USER node
 
 CMD ["npm", "start"]
